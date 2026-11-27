@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Milija">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#0f1a0d"/>
+      <stop offset="100%" stop-color="#040604"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eaf7e7"/>
+      <stop offset="45%" stop-color="#a2b89c"/>
+      <stop offset="100%" stop-color="#47543f"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9dff6b"/>
+      <stop offset="100%" stop-color="#1fd400"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="240" height="240" rx="40" fill="url(#bg)"/>
+
+  <circle cx="120" cy="116" r="76" fill="none" stroke="#39ff14" stroke-width="3" opacity="0.85" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.85;0.35;0.85" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="116" r="76" fill="none" stroke="#d6ffc4" stroke-width="1" opacity="0.45"/>
+
+  <ellipse cx="120" cy="126" rx="96" ry="29" fill="none" stroke="#39ff14" stroke-width="5"
+           opacity="0.5" transform="rotate(-18 120 126)" filter="url(#glow)"/>
+
+  <g filter="url(#glow)">
+    <path d="M62 168 L62 76 L92 76 L120 128 L148 76 L178 76 L178 168 L150 168 L150 120 L120 172 L90 120 L90 168 Z"
+          fill="url(#metal)" stroke="url(#edge)" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M62 168 L62 76 L92 76 L120 128 L120 172 L90 120 L90 168 Z" fill="#ffffff" opacity="0.09"/>
+  </g>
+</svg>
