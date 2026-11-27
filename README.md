@@ -21,8 +21,9 @@ labelled limits, and explicit "not available" states instead of confident market
 
 | Project | Stack | What it does |
 | --- | --- | --- |
-| [**miliconfigpro-v1**](https://github.com/miladjahani/miliconfigpro-v1) | TypeScript · Workers · D1 | Control plane that deploys, validates and distributes proxy configurations — no external backend |
+| [**Milizeroooo**](https://github.com/miladjahani/Milizeroooo) | JavaScript · Workers & Pages · D1 | miliconfig v3.9.1 — proxy infrastructure control centre with auto-migrating D1, fixed-IP mode and multi-theme UI |
 | [**Milinovpn**](https://github.com/miladjahani/Milinovpn) | Flutter · Go | Android client: VLESS, WARP, MASQUE, Psiphon, Tor and a real Cloudflare/WARP scanner |
+| [**miliconfigpro-v1**](https://github.com/miladjahani/miliconfigpro-v1) | TypeScript · Workers · D1 | Control plane that deploys, validates and distributes proxy configurations — no external backend |
 | [**Scanner**](https://github.com/miladjahani/Scanner) | Go (gomobile) · Flutter | IPv4/IPv6 Cloudflare endpoint scanner with TLS, trace-colo and speed scoring |
 | [**Mizetusi**](https://github.com/miladjahani/Mizetusi) | Python · FastAPI · Xray-core | NEXUS control plane — real Xray users, probed nodes, per-client subscriptions |
 | [**milios1**](https://github.com/miladjahani/milios1) · [**Milivonfigos4-1**](https://github.com/miladjahani/Milivonfigos4-1) | JavaScript · Workers · D1 | MiliconfigOS v4.0 — English and Persian / RTL editions |
@@ -59,7 +60,8 @@ labelled limits, and explicit "not available" states instead of confident market
 مستندات هر پروژه صادقانه است: هر عدد از یک بررسی واقعی می‌آید و هر قابلیتی که کار نکند،
 به‌عنوان «در دسترس نیست» برچسب می‌خورد.
 
-**پروژهٔ اصلی:** [miliconfigpro-v1](https://github.com/miladjahani/miliconfigpro-v1) ·
+**پروژهٔ پرچم‌دار:** [Milizeroooo](https://github.com/miladjahani/Milizeroooo) ·
+**کنترل‌پلین v4:** [miliconfigpro-v1](https://github.com/miladjahani/miliconfigpro-v1) ·
 **کلاینت اندروید:** [Milinovpn](https://github.com/miladjahani/Milinovpn)
 
 ارتباط: [@miliconfig](https://t.me/miliconfig)
