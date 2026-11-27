@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=miladjahani&bg_color=0b140b&color=84cc16&line=a3e635&point=ffffff&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=miladjahani&theme=github_dark" alt="Contribution summary" />
 </p>
 
 ---
