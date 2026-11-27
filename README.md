@@ -1,22 +1,37 @@
 <div align="center">
 
-# Milad Jahani
+<img src="https://raw.githubusercontent.com/miladjahani/miladjahani/main/assets/milija-logo.svg" width="160" alt="Milija logo" />
 
-**Censorship-resistant networking tooling — proxies, control planes and clients that run on the edge.**
+# Milija
 
-[![Telegram](https://img.shields.io/badge/Telegram-%40miliconfig-29B6F6?style=flat-square&logo=telegram&logoColor=white)](https://t.me/miliconfig)
-[![Followers](https://img.shields.io/github/followers/miladjahani?label=Followers&style=flat-square&color=84cc16)](https://github.com/miladjahani?tab=followers)
+<a href="https://github.com/miladjahani"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=84CC16&center=true&vCenter=true&width=640&lines=Censorship-resistant+networking+tooling;Miliconfig+%C2%B7+Cloudflare+Workers+%2B+D1;Flutter+%2B+Go+Android+clients;Measure%2C+don%27t+claim." alt="Typing SVG" /></a>
+
+<br/>
+
+<a href="https://github.com/miladjahani?tab=followers"><img src="https://img.shields.io/badge/FOLLOW-84cc16?style=for-the-badge&labelColor=0b140b&logo=github&logoColor=white" alt="Follow" /></a>
+<a href="https://github.com/miladjahani/Milizeroooo/stargazers"><img src="https://img.shields.io/badge/%E2%98%85_STAR_MILIZEROOOO-84cc16?style=for-the-badge&labelColor=0b140b&logo=github&logoColor=white" alt="Star Milizeroooo" /></a>
+<a href="https://github.com/miladjahani/Milinovpn/releases"><img src="https://img.shields.io/badge/RELEASES-84cc16?style=for-the-badge&labelColor=0b140b&logo=rocket&logoColor=white" alt="Releases" /></a>
+<a href="https://t.me/miliconfig"><img src="https://img.shields.io/badge/TELEGRAM-29b6f6?style=for-the-badge&labelColor=0b140b&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 <sub>فارسی پایین‌تر ↓</sub>
 
 </div>
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=miladjahani&show_icons=true&hide_border=true&bg_color=0b140b&title_color=84cc16&icon_color=84cc16&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
+  <img height="160" src="https://streak-stats.demolab.com?user=miladjahani&hide_border=true&background=0b140b&ring=84cc16&fire=a3e635&currStreakLabel=84cc16&sideLabels=c9d1d9&dates=8b949e" alt="Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=miladjahani&bg_color=0b140b&color=84cc16&line=a3e635&point=ffffff&hide_border=true&area=true" alt="Contribution graph" />
+</p>
 
 ---
 
 ## What I build
 
 The **miliconfig** stack: self-hosted proxy infrastructure that runs on Cloudflare's edge and on
-ordinary Android devices. Every project below documents what actually works — measured probes,
+ordinary Android devices. Every project documents what actually works — measured probes,
 labelled limits, and explicit "not available" states instead of confident marketing.
 
 | Project | Stack | What it does |
@@ -39,6 +54,7 @@ labelled limits, and explicit "not available" states instead of confident market
 ![Cloudflare Workers](https://img.shields.io/badge/Workers-f38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Cloudflare D1](https://img.shields.io/badge/D1-f38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+![GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-84cc16?style=flat-square&logo=gnu&logoColor=white)
 
 ## Working principles
 
@@ -62,10 +78,14 @@ labelled limits, and explicit "not available" states instead of confident market
 **پروژهٔ پرچم‌دار:** [Milizeroooo](https://github.com/miladjahani/Milizeroooo) ·
 **کلاینت اندروید:** [Milinovpn](https://github.com/miladjahani/Milinovpn)
 
-ارتباط: [@miliconfig](https://t.me/miliconfig)
+<br/>
+
+<a href="https://github.com/miladjahani/Milizeroooo/stargazers"><img src="https://img.shields.io/badge/%E2%98%85_%D8%B3%D8%AA%D8%A7%D8%B1%D9%87_%D8%A8%D8%AF%D9%87-84cc16?style=for-the-badge&labelColor=0b140b&logo=github&logoColor=white" alt="Star" /></a>
+<a href="https://github.com/miladjahani/Milinovpn/releases"><img src="https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF_%D9%86%D8%B3%D8%AE%D9%87-84cc16?style=for-the-badge&labelColor=0b140b&logo=rocket&logoColor=white" alt="Download" /></a>
+<a href="https://t.me/miliconfig"><img src="https://img.shields.io/badge/%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-29b6f6?style=for-the-badge&labelColor=0b140b&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 </div>
 
 ---
 
-<sub>All repositories are licensed under GPL-3.0 unless stated otherwise.</sub>
+<sub align="center">All repositories are licensed under GPL-3.0 unless stated otherwise.</sub>
